@@ -18,13 +18,3 @@ A presentation about platform engineering and the journey of building a develope
 
 [View presentation](./ee-devclub/)
 
-## Author
-
-**Markus Backman**
-Technology Enterprise Domain Architect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-markus--backman-blue?logo=linkedin)](https://www.linkedin.com/in/markus-backman)
-
-## License
-
-These presentations are shared for educational purposes.
