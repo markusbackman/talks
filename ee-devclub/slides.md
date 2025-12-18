@@ -20,7 +20,7 @@ spaceTravel: true
 spaceThrottle: 0.005
 ---
 
-<LaunchCountdown target="2025-12-18T18:00:00" />
+<LaunchCountdown target="2025-12-18T19:00:00" />
 <AudioPlaylist :tracks="['/music/20K and Beyond.mp3', '/music/Launch Beyond Limits.mp3', '/music/Observability Star - Tracing the Light.mp3', '/music/You Build It, You Run It — Gravity Break.mp3', '/music/The Andromeda Anthem.mp3']" loop />
 
 <div class="absolute bottom-8 left-10">
@@ -45,15 +45,15 @@ spaceThrottle: 0.005
     class="translate-y-0 opacity-100">
     <img src="/person/me.jpg" w-50 h-50 rounded-full object-cover mb-5>
     <span font-semibold text-3xl >Markus Backman</span>
-    <div items-center justify-center>
+    <div text-center>
       <div>
-        <span text-sm justify-center h-full class="opacity-70">Technology Enterprise Domain Architect</span>
+        <span text-sm class="opacity-70">Technology Enterprise Domain Architect</span>
       </div>
       <div>
-        <span flex text-xs justify-center h-full class="opacity-50">Developer turned Architect</span>
+        <span text-xs class="opacity-50">Developer turned Architect</span>
       </div>
       <div text-sm flex items-center justify-center gap-2 mt-4>
-        <div i-ri:linkedin-fill text-2xl /><span underline decoration-dashed font-mono decoration-zinc-300>markus-backman</span>
+        <div i-ri:linkedin-fill text-2xl /><span underline decoration-dashed font-mono decoration-zinc-300>www.linkedin.com/in/markus-backman/</span>
       </div>
     </div>
   </div>
@@ -951,7 +951,7 @@ glowHue: 175
       <div i-carbon:checkmark-outline text-teal-300 h-20 w-20 />
     </div>
     <div bg="teal-800/30" w-full px-4 py-2 h="5rem" flex items-center justify-center text-center>
-      <span>Compliant with Design</span>
+      <span>Compliant by Design</span>
     </div>
   </div>
 
@@ -1035,6 +1035,10 @@ glowHue: 175
           <div flex items-center gap-2>
             <div i-carbon:checkmark-outline text-green-300 text-xs />
             <span text-xs>Audit trail</span>
+          </div>
+          <div flex items-center gap-2>
+            <div i-carbon:checkmark-outline text-green-300 text-xs />
+            <span text-xs>Automatic and manual rollback</span>
           </div>
         </div>
       </div>
@@ -1465,12 +1469,7 @@ glowHue: 175
 glowSeed: 200
 ---
 
-<video
-  v-motion
-  :initial="{ opacity: 0, scale: 0.95 }"
-  :enter="{ opacity: 1, scale: 1, transition: { delay: 200, duration: 500 } }"
-  controls playsinline class="max-h-180 rounded-lg shadow-2xl"
->
+<video controls playsinline class="max-h-180 rounded-lg shadow-2xl">
   <source src="/awardvideo.mp4" type="video/mp4" />
 </video>
 
@@ -1481,7 +1480,6 @@ glowSeed: 190
 glowHue: 175
 class: py-6
 ---
-
 # Voices from the platform
 
 <div flex flex-col gap-2 mt-12>
@@ -1522,6 +1520,36 @@ class: py-6
 </div>
 
 ---
+layout: center
+spaceTravel: true
+spaceThrottle: 0.2
+glowHue: 30
+glowSeed: 185
+---
+
+<div flex flex-col items-center gap-6>
+  <div text-2xl font-light opacity-80>Deployment Celebrations</div>
+  <div text-lg opacity-60>My home version - fires on each deployment</div>
+  <video controls playsinline autoplay muted class="max-h-100 rounded-lg shadow-2xl">
+    <source src="/rocket_deploy.mov" type="video/mp4" />
+  </video>
+</div>
+
+---
+layout: center
+spaceTravel: true
+spaceThrottle: 0.2
+glowHue: 30
+glowSeed: 186
+---
+
+<div flex flex-col items-center gap-6>
+  <div text-2xl font-light opacity-80>The Real Deal</div>
+  <div text-lg opacity-60>Now available at Swedbank's Stockholm HQ</div>
+  <img src="/rocket_hq.png" class="max-h-100 rounded-lg shadow-2xl" />
+</div>
+
+---
 layout: cover
 class: text-center
 spaceTravel: true
@@ -1546,7 +1574,7 @@ glowHue: 175
 glowSeed: 102
 ---
 
-<DeploymentCounter :max-count="116" :duration="5000" :start-throttle="0.005" :end-throttle="1" :delay="500" label="Teams in production"/>
+<DeploymentCounter :max-count="117" :duration="3000" :start-throttle="0.005" :end-throttle="1" :delay="500" label="Teams in production"/>
 
 <div v-click mt-8 flex justify-center>
   <div
@@ -1566,7 +1594,7 @@ glowHue: 175
 glowSeed: 248
 ---
 
-<DeploymentCounter :max-count="563" :duration="5000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Apps in production"/>
+<DeploymentCounter :max-count="567" :duration="5000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Apps in production"/>
 
 
 <div v-click mt-8 flex justify-center>
@@ -1575,7 +1603,7 @@ glowSeed: 248
     rounded-lg px-6 py-3 flex items-center gap-3
   >
     <div i-carbon:trend-up text-green-300 text-2xl />
-    <span text-lg text-green-100>24% increase from 2024</span>
+    <span text-lg text-green-100>25% increase from 2024</span>
   </div>
 </div>
 
@@ -1587,7 +1615,7 @@ glowHue: 175
 glowSeed: 220
 ---
 
-<DeploymentCounter :max-count="37578" :duration="10000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Deployments this year"/>
+<DeploymentCounter :max-count="38432" :duration="7000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Deployments this year"/>
 
 <div v-click mt-8 flex justify-center>
   <div
@@ -1595,7 +1623,7 @@ glowSeed: 220
     rounded-lg px-6 py-3 flex items-center gap-3
   >
     <div i-carbon:trend-up text-green-300 text-2xl />
-    <span text-lg text-green-100>80% increase from 2024</span>
+    <span text-lg text-green-100>82% increase from 2024</span>
   </div>
 </div>
 
@@ -1624,30 +1652,10 @@ layout: center
 spaceTravel: true
 spaceThrottle: 0.005
 glowHue: 175
-glowSeed: 152
----
-
-<DeploymentCounter :max-count="1000000" :duration="12000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Pipeline jobs executed"/>
-
-<div v-click mt-8 flex justify-center>
-  <div
-    border="2 solid green-500/30" bg="green-500/10" backdrop-blur-sm
-    rounded-lg px-6 py-3 flex items-center gap-3
-  >
-    <div i-carbon:trend-up text-green-300 text-2xl />
-    <span text-lg text-green-100>66% increase from 2024</span>
-  </div>
-</div>
-
----
-layout: center
-spaceTravel: true
-spaceThrottle: 0.005
-glowHue: 175
 glowSeed: 165
 ---
 
-<DeploymentCounter :max-count="29099" :duration="6000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Requests/second"/>
+<DeploymentCounter :max-count="29099" :duration="5000" :start-throttle="0.005" :end-throttle="1" :delay="2000" label="Requests/second"/>
 
 ---
 spaceTravel: true
@@ -1679,20 +1687,20 @@ class: py-6
       </div>
       <div>
         <div flex items-center justify-between mb-1>
-          <span text-sm>Java 21</span>
-          <span text-amber-300 font-bold>35%</span>
-        </div>
-        <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
-          <div w="35%" h-full bg-amber-500 rounded-full></div>
-        </div>
-      </div>
-      <div>
-        <div flex items-center justify-between mb-1>
           <span text-sm>Java 22</span>
           <span text-amber-300 font-bold>6%</span>
         </div>
         <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
           <div w="6%" h-full bg-amber-600 rounded-full></div>
+        </div>
+      </div>
+      <div>
+        <div flex items-center justify-between mb-1>
+          <span text-sm>Java 21</span>
+          <span text-amber-300 font-bold>35%</span>
+        </div>
+        <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
+          <div w="35%" h-full bg-amber-500 rounded-full></div>
         </div>
       </div>
     </div>
@@ -1717,20 +1725,20 @@ class: py-6
       </div>
       <div>
         <div flex items-center justify-between mb-1>
-          <span text-sm>Java 21</span>
-          <span text-cyan-300 font-bold>13%</span>
-        </div>
-        <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
-          <div w="13%" h-full bg-cyan-500 rounded-full></div>
-        </div>
-      </div>
-      <div>
-        <div flex items-center justify-between mb-1>
           <span text-sm>Java 24</span>
           <span text-cyan-300 font-bold>11%</span>
         </div>
         <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
-          <div w="11%" h-full bg-cyan-600 rounded-full></div>
+          <div w="11%" h-full bg-cyan-800 rounded-full></div>
+        </div>
+      </div>
+      <div>
+        <div flex items-center justify-between mb-1>
+          <span text-sm>Java 21</span>
+          <span text-cyan-300 font-bold>13%</span>
+        </div>
+        <div w-full h-4 bg="white/10" rounded-full overflow-hidden>
+          <div w="13%" h-full bg-cyan-800 rounded-full></div>
         </div>
       </div>
     </div>
@@ -1777,7 +1785,7 @@ class: py-6
     <div font-semibold>Join the community!</div>
   </div>
   <div px-4 py-3>
-    <div text-sm opacity-80>Join <span text-cyan-300 font-bold>1453</span> other developers currently working on Andromeda.</div>
+    <div text-sm opacity-80>Join <span text-cyan-300 font-bold>1466</span> other developers currently working on Andromeda.</div>
   </div>
 </div>
 
@@ -1795,7 +1803,7 @@ class: py-6
     <div font-semibold>Ready for production</div>
   </div>
   <div px-4 py-3>
-    <div text-sm opacity-80><span text-cyan-300 font-bold>116</span> teams are together running <span text-cyan-300 font-bold>563</span> apps in production!</div>
+    <div text-sm opacity-80><span text-cyan-300 font-bold>117</span> teams are together running <span text-cyan-300 font-bold>567</span> apps in production!</div>
   </div>
 </div>
 
@@ -1804,7 +1812,7 @@ class: py-6
     <div font-semibold>Deploy when you want</div>
   </div>
   <div px-4 py-3>
-    <div text-sm opacity-80><span text-cyan-300 font-bold>205</span> deploys to prod today, <span text-cyan-300 font-bold>37812</span> this year, the team decides when to deploy!</div>
+    <div text-sm opacity-80><span text-cyan-300 font-bold>165</span> deploys to prod today, <span text-cyan-300 font-bold>38432</span> this year, the team decides when to deploy!</div>
   </div>
 </div>
 
@@ -1813,7 +1821,7 @@ class: py-6
     <div font-semibold>Latest deploy</div>
   </div>
   <div px-4 py-3>
-    <div text-sm opacity-80><span text-cyan-300 font-bold>exp-corporate-group</span> was deployed <span text-cyan-300 font-bold>22 minutes ago</span> by Corporate Group Structure Management</div>
+    <div text-sm opacity-80><span text-cyan-300 font-bold>worker-push-channel-verifier</span> was deployed <span text-cyan-300 font-bold>10 minutes ago</span> by Mobile App Baltics</div>
   </div>
 </div>
 
@@ -1822,7 +1830,7 @@ class: py-6
     <div font-semibold>Leaderboard</div>
   </div>
   <div px-4 py-3>
-    <div text-sm opacity-80>Well done <span text-cyan-300 font-bold>Savings Backend Integration Team</span> for deploying to prod <span text-cyan-300 font-bold>174 times</span> this month!</div>
+    <div text-sm opacity-80>Well done <span text-cyan-300 font-bold>Savings Backend Integration Team</span> for deploying to prod <span text-cyan-300 font-bold>214 times</span> this month!</div>
   </div>
 </div>
 
